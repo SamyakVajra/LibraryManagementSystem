@@ -1,0 +1,355 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Dotnet\\LibraryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\shared\\alreadyreturned.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\shared\\alreadyreturned.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\shared\\notavailable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\shared\\notavailable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\viewmodel\\returnviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\viewmodel\\returnviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\borrow\\return.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\borrow\\return.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\borrow\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\borrow\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\viewmodel\\borrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\viewmodel\\borrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\shared\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\shared\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|e:\\dotnet\\librarymanagement\\librarymanagement\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DEF0D7-CE0C-4A68-B5EF-C3BE38762814}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlreadyReturned.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\AlreadyReturned.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Shared\\AlreadyReturned.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\AlreadyReturned.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Shared\\AlreadyReturned.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T11:45:04.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotAvailable.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\NotAvailable.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Shared\\NotAvailable.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\NotAvailable.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Shared\\NotAvailable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T11:40:30.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Controllers\\BorrowController.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "LibraryManagement\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAvwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:33:44.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Return.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Borrow\\Return.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Borrow\\Return.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Borrow\\Return.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Borrow\\Return.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T10:22:10.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Borrow\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Borrow\\Create.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Borrow\\Create.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Borrow\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T09:47:32.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReturnViewModel.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\ViewModel\\ReturnViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\ViewModel\\ReturnViewModel.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\ViewModel\\ReturnViewModel.cs",
+              "RelativeToolTip": "LibraryManagement\\ViewModel\\ReturnViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:26:42.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BorrowViewModel.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\ViewModel\\BorrowViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\ViewModel\\BorrowViewModel.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\ViewModel\\BorrowViewModel.cs",
+              "RelativeToolTip": "LibraryManagement\\ViewModel\\BorrowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:17:21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Shared\\NotFound.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\NotFound.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Shared\\NotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:06:19.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Books\\Delete.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Delete.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Books\\Delete.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwEcAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T11:55:32.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Books\\Edit.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T10:45:31.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Books\\Create.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T09:57:00.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Controllers\\BooksController.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryManagement\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwHoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T06:19:28.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Details.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Books\\Details.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Details.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Books\\Details.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T09:37:26.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T07:03:58.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagement\\Views\\Books\\Index.cshtml",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagement\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T06:36:51.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Program.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Program.cs",
+              "RelativeToolTip": "LibraryManagement\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:19:35.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryManagement\\appsettings.json",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\appsettings.json",
+              "RelativeToolTip": "LibraryManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T11:17:27.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Models\\LibraryContext.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\LibraryContext.cs",
+              "RelativeToolTip": "LibraryManagement\\Models\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:12:57.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Models\\BorrowRecord.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\BorrowRecord.cs",
+              "RelativeToolTip": "LibraryManagement\\Models\\BorrowRecord.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:39:50.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Book.cs",
+              "DocumentMoniker": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Models\\Book.cs",
+              "ToolTip": "E:\\Dotnet\\LibraryManagement\\LibraryManagement\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryManagement\\Models\\Book.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwB0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:31:25.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
